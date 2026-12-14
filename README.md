@@ -62,6 +62,7 @@ Diseño bases de datos y dispositivos de encuesta (**2 000+ habitantes** en terr
 
 | Repo | Stack | Descripción | Demo |
 |---|---|---|---|
+| [**donnees-publiques-fr**](https://github.com/CynarJulep/donnees-publiques-fr) | SQL · DuckDB · Python | Estudios reproducibles con datos públicos franceses (DEPP, INSEE, ANCT) | [**DEPP 01 ↗**](https://github.com/CynarJulep/donnees-publiques-fr/tree/main/01-inegalites-scolaires) |
 | [**compresor**](https://github.com/CynarJulep/compresor) | Python · Streamlit | Compresor y unificador offline de PDFs e imágenes administrativas | [**compresorsac.streamlit.app ↗**](https://compresorsac.streamlit.app) |
 | [**feriado-widget**](https://github.com/CynarJulep/feriado-widget) | HTML · CSS · JS | Widget ligero para consultar próximos feriados en Argentina | [**GitHub Pages ↗**](https://cynarjulep.github.io/feriado-widget/) |
 | [**Trabajo-Final-Eant**](https://github.com/CynarJulep/Trabajo-Final-Eant) | R · Shiny · Leaflet | Análisis espacial del delito en CABA (EANT Social Data Analytics) | — |
